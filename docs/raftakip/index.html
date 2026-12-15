@@ -7,21 +7,40 @@
   <style>
     :root {
       --bg: #f5faf9;
+      --bg-glow: #dff3ef;
       --card: #ffffff;
       --text: #132a27;
       --muted: #4b6561;
       --accent: #0f766e;
+      --accent-ink: #ffffff;
       --border: #d9e9e6;
       --badge-bg: #e6f6f3;
+      --code-bg: #eef5f4;
+      --shadow: 0 8px 28px rgba(15, 118, 110, 0.08);
+    }
+    html[data-theme="dark"] {
+      --bg: #0b1320;
+      --bg-glow: #113a3d;
+      --card: #131f33;
+      --text: #f8fafc;
+      --muted: #9fb0c7;
+      --accent: #14b8a6;
+      --accent-ink: #042f2e;
+      --border: #243652;
+      --badge-bg: rgba(20, 184, 166, 0.14);
+      --code-bg: #1c2c46;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      background: radial-gradient(circle at top right, var(--bg-glow) 0%, var(--bg) 48%);
       color: var(--text);
+      min-height: 100vh;
       line-height: 1.65;
       padding: 24px 16px 48px;
+      transition: background 0.2s ease, color 0.2s ease;
     }
     .container {
       max-width: 820px;
@@ -29,15 +48,62 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 28px 24px;
-      box-shadow: 0 8px 28px rgba(15, 118, 110, 0.06);
+      padding: 26px 24px 30px;
+      box-shadow: var(--shadow);
     }
-    .header-row {
+    .topbar {
       display: flex;
-      align-items: flex-start;
       justify-content: space-between;
+      align-items: center;
       gap: 12px;
       flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--bg);
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 5px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
     }
     h1 {
       margin: 0;
@@ -52,6 +118,7 @@
       padding-bottom: 6px;
     }
     p, li { font-size: 0.97rem; }
+    a { color: var(--accent); }
     .meta { color: var(--muted); font-size: 0.9rem; margin: 6px 0 18px; }
     .summary {
       background: var(--badge-bg);
@@ -61,55 +128,48 @@
       margin: 14px 0 20px;
       font-size: 0.94rem;
     }
-    .lang-switch {
-      display: inline-flex;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      background: var(--bg);
-      padding: 3px;
-      gap: 2px;
-      flex-shrink: 0;
-    }
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      font-weight: 700;
-      font-size: 0.85rem;
-      padding: 6px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-    .lang-btn.active {
-      background: var(--accent);
-      color: #ffffff;
-    }
     .hidden { display: none; }
     code {
-      background: #eef5f4;
+      background: var(--code-bg);
       padding: 2px 6px;
       border-radius: 5px;
       font-size: 0.9em;
     }
   </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('xashruu_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <main class="container">
-    <div class="header-row">
-      <div>
-        <h1 id="page-title">RafTakip — Privacy Policy</h1>
-        <p class="meta" id="page-meta">
-          Publisher: <strong>xashruu</strong> &nbsp;|&nbsp;
-          Package: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp;
-          Last Updated: December 15, 2026
-        </p>
-      </div>
-      <div class="lang-switch" role="group" aria-label="Language switch">
-        <button type="button" id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
-        <button type="button" id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+    <div class="topbar">
+      <a class="back-link" href="../" id="back-link">← xashruu</a>
+      <div class="controls">
+        <button type="button" id="btn-theme" class="theme-btn" onclick="toggleTheme()"></button>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+          <button type="button" id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+        </div>
       </div>
     </div>
+
+    <h1 id="page-title">RafTakip — Privacy Policy</h1>
+    <p class="meta" id="page-meta">
+      Publisher: <strong>xashruu</strong> &nbsp;|&nbsp;
+      Package: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp;
+      Last Updated: December 15, 2026
+    </p>
 
     <section id="content-en">
       <div class="summary">
@@ -185,8 +245,54 @@
   </main>
 
   <script>
-    function setLang(lang) {
+    const THEME_KEY = 'xashruu_theme';
+    const LANG_KEY = 'xashruu_lang';
+
+    function getTheme() {
+      try {
+        const saved = localStorage.getItem(THEME_KEY);
+        if (saved === 'dark' || saved === 'light') return saved;
+      } catch (e) {}
+      return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ? 'dark'
+        : 'light';
+    }
+
+    function getLang() {
+      try {
+        const saved = localStorage.getItem(LANG_KEY);
+        if (saved === 'en' || saved === 'tr') return saved;
+      } catch (e) {}
+      return (navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+    }
+
+    function applyTheme(theme, persist) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (persist) {
+        try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+      }
+      updateThemeButton(getLang(), theme);
+    }
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme') || getTheme();
+      applyTheme(current === 'dark' ? 'light' : 'dark', true);
+    }
+
+    function updateThemeButton(lang, theme) {
       const isTr = lang === 'tr';
+      const btn = document.getElementById('btn-theme');
+      if (!btn) return;
+      btn.textContent = theme === 'dark'
+        ? (isTr ? '☀️ Açık' : '☀️ Light')
+        : (isTr ? '🌙 Koyu' : '🌙 Dark');
+    }
+
+    function setLang(lang, persist) {
+      const isTr = lang === 'tr';
+      if (persist !== false) {
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      }
       document.documentElement.lang = isTr ? 'tr' : 'en';
       document.title = isTr
         ? 'RafTakip — Gizlilik Politikası'
@@ -197,17 +303,25 @@
       document.getElementById('page-meta').innerHTML = isTr
         ? 'Yayıncı: <strong>xashruu</strong> &nbsp;|&nbsp; Paket Adı: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp; Son Güncelleme: 15 Aralık 2026'
         : 'Publisher: <strong>xashruu</strong> &nbsp;|&nbsp; Package: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp; Last Updated: December 15, 2026';
+      document.getElementById('back-link').textContent = isTr ? '← Tüm Uygulamalar' : '← All Apps';
 
       document.getElementById('content-en').classList.toggle('hidden', isTr);
       document.getElementById('content-tr').classList.toggle('hidden', !isTr);
       document.getElementById('btn-en').classList.toggle('active', !isTr);
       document.getElementById('btn-tr').classList.toggle('active', isTr);
+
+      const theme = document.documentElement.getAttribute('data-theme') || getTheme();
+      updateThemeButton(lang, theme);
     }
 
-    (function initLang() {
-      const browserLang = (navigator.language || '').toLowerCase();
-      setLang(browserLang.startsWith('tr') ? 'tr' : 'en');
-    })();
+    function syncFromStorage() {
+      applyTheme(getTheme(), false);
+      setLang(getLang(), false);
+    }
+
+    syncFromStorage();
+    window.addEventListener('pageshow', syncFromStorage);
+    window.addEventListener('storage', syncFromStorage);
   </script>
 </body>
 </html>
