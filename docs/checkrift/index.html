@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CheckRift — Privacy Policy / Gizlilik Politikası | xashruu</title>
+    <style>
+      :root {
+        --bg: #0f0a1e;
+        --card: #1a1233;
+        --border: rgba(245, 184, 46, 0.28);
+        --text: #f3efe6;
+        --muted: #b8b0cc;
+        --gold: #f5b82e;
+        --pill: rgba(245, 184, 46, 0.14);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        background: radial-gradient(circle at top, #1f143d 0%, var(--bg) 60%);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 24px 16px 48px;
+      }
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 28px 24px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 16px;
+        margin-bottom: 22px;
+      }
+      .brand {
+        font-size: 1.35rem;
+        font-weight: 800;
+        color: var(--gold);
+        margin: 0;
+      }
+      .sub {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 4px 0 0;
+      }
+      .lang-switch {
+        display: inline-flex;
+        gap: 6px;
+        background: rgba(0, 0, 0, 0.28);
+        padding: 4px;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .lang-btn {
+        background: transparent;
+        border: none;
+        color: var(--muted);
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 6px 12px;
+        border-radius: 7px;
+        cursor: pointer;
+      }
+      .lang-btn.active {
+        background: var(--pill);
+        color: var(--gold);
+      }
+      h2 {
+        color: var(--gold);
+        font-size: 1.08rem;
+        margin: 22px 0 8px;
+      }
+      p,
+      li {
+        color: var(--text);
+        font-size: 0.96rem;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      a {
+        color: var(--gold);
+      }
+      .badge {
+        display: inline-block;
+        background: var(--pill);
+        border: 1px solid var(--border);
+        color: var(--gold);
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+      .hidden {
+        display: none;
+      }
+      footer {
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <span class="badge">CheckRift · com.xashruu.checkrift</span>
+          <h1 class="brand">Privacy Policy / Gizlilik Politikası</h1>
+          <p class="sub">Publisher: xashruu · Last Updated: December 15, 2026</p>
+        </div>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <button type="button" id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+          <button type="button" id="btn-tr" class="lang-btn" onclick="setLang('tr')">Türkçe</button>
+        </nav>
+      </header>
+
+      <section id="sec-en" lang="en">
+        <p>
+          This Privacy Policy explains how <strong>xashruu</strong> handles information when you use the mobile game
+          <strong>CheckRift</strong> (package ID: <code>com.xashruu.checkrift</code>).
+        </p>
+
+        <h2>1. Zero Personal Data Collection</h2>
+        <p>
+          <strong>CheckRift does not collect, store on external servers, sell, or share any personal data.</strong>
+          The app is completely free, contains no advertisements, and does not include third-party advertising SDKs,
+          advertising IDs (<code>AD_ID</code>), behavioral trackers, or analytics SDKs.
+        </p>
+
+        <h2>2. Local On-Device Storage</h2>
+        <p>
+          Game settings (language, visual theme, board theme, sound toggles), optional local profile nickname/avatar,
+          campaign progress, and puzzle statistics are stored strictly on your own device via local application
+          storage. Uninstalling the app removes this local data.
+        </p>
+
+        <h2>3. Permissions &amp; Network Access</h2>
+        <ul>
+          <li>
+            <strong>Internet access (optional):</strong> Used solely when you open the Daily Puzzle section to fetch
+            public, anonymous chess puzzle data over HTTPS. If you are offline, CheckRift falls back to its built-in
+            offline puzzle library automatically. No personal identifiers or account tokens are transmitted.
+          </li>
+          <li>
+            <strong>Backups disabled:</strong> Android cloud auto-backup is disabled (<code>allowBackup="false"</code>).
+          </li>
+        </ul>
+
+        <h2>4. Children's Privacy</h2>
+        <p>
+          Because CheckRift does not collect personal data, run ads, or track users, it does not knowingly collect
+          personal information from children under 13 (or the applicable age in your jurisdiction).
+        </p>
+
+        <h2>5. Changes &amp; Contact</h2>
+        <p>
+          If this policy is updated in future versions (for example, if optional cloud sync or monetization features
+          are added later), the updated policy will be published on this page prior to release.
+        </p>
+        <p>
+          For any questions or privacy requests, contact <strong>xashruu</strong> at
+          <a href="mailto:xashruu.interactive@outlook.com">xashruu.interactive@outlook.com</a>.
+        </p>
+      </section>
+
+      <section id="sec-tr" lang="tr" class="hidden">
+        <p>
+          Bu Gizlilik Politikası, <strong>xashruu</strong> tarafından sunulan <strong>CheckRift</strong> mobil oyunu
+          (paket adı: <code>com.xashruu.checkrift</code>) kullanılırken verilerin nasıl ele alındığını açıklar.
+        </p>
+
+        <h2>1. Kişisel Veri Toplanmaz</h2>
+        <p>
+          <strong>CheckRift hiçbir kişisel veriyi harici sunucularda toplamaz, satmaz ve üçüncü taraflarla paylaşmaz.</strong>
+          Uygulama tamamen ücretsiz ve reklamsızdır; bünyesinde reklam SDK'sı, Reklam Kimliği (<code>AD_ID</code>),
+          davranış takip aracı veya analitik SDK bulunmaz.
+        </p>
+
+        <h2>2. Yalnızca Cihaz İçi Yerel Depolama</h2>
+        <p>
+          Oyun ayarları (dil, arayüz/tahta teması, ses tercihleri), isteğe bağlı yerel oyuncu adı/avatarı, sefer
+          ilerlemesi ve bulmaca istatistikleri yalnızca kendi cihazınızda yerel uygulama depolama alanında saklanır.
+          Uygulama cihazdan kaldırıldığında bu yerel veriler silinir.
+        </p>
+
+        <h2>3. İzinler ve Ağ Erişimi</h2>
+        <ul>
+          <li>
+            <strong>İnternet erişimi (isteğe bağlı):</strong> Yalnızca Günlük Bulmaca açıldığında herkese açık, anonim
+            satranç bulmacası verisini HTTPS üzerinden almak için kullanılır. İnternet yoksa oyun otomatik olarak yerleşik
+            çevrimdışı bulmaca kütüphanesini kullanır. Hiçbir kişisel kimlik bilgisi gönderilmez.
+          </li>
+          <li>
+            <strong>Yedekleme kapalı:</strong> Android otomatik bulut yedeklemesi güvenlik amacıyla kapalıdır
+            (<code>allowBackup="false"</code>).
+          </li>
+        </ul>
+
+        <h2>4. Çocukların Gizliliği</h2>
+        <p>
+          CheckRift kişisel veri toplamadığı, reklam göstermediği ve kullanıcı takibi yapmadığı için çocuklardan
+          bilerek kişisel bilgi toplamaz.
+        </p>
+
+        <h2>5. Güncellemeler ve İletişim</h2>
+        <p>
+          Gelecek sürümlerde yeni özellikler eklendiğinde bu politika yayın öncesinde güncellenerek aynı adresten
+          paylaşılacaktır.
+        </p>
+        <p>
+          Her türlü soru ve gizlilik talebiniz için <strong>xashruu</strong> yayıncısına
+          <a href="mailto:xashruu.interactive@outlook.com">xashruu.interactive@outlook.com</a>
+          adresinden ulaşabilirsiniz.
+        </p>
+      </section>
+
+      <footer>
+        © 2026 xashruu · CheckRift · <a href="mailto:xashruu.interactive@outlook.com">xashruu.interactive@outlook.com</a>
+      </footer>
+    </main>
+
+    <script>
+      function setLang(lang) {
+        var enSec = document.getElementById('sec-en');
+        var trSec = document.getElementById('sec-tr');
+        var btnEn = document.getElementById('btn-en');
+        var btnTr = document.getElementById('btn-tr');
+        if (lang === 'tr') {
+          enSec.classList.add('hidden');
+          trSec.classList.remove('hidden');
+          btnTr.classList.add('active');
+          btnEn.classList.remove('active');
+          document.documentElement.lang = 'tr';
+        } else {
+          trSec.classList.add('hidden');
+          enSec.classList.remove('hidden');
+          btnEn.classList.add('active');
+          btnTr.classList.remove('active');
+          document.documentElement.lang = 'en';
+        }
+      }
+      if (navigator.language && navigator.language.toLowerCase().indexOf('tr') === 0) {
+        setLang('tr');
+      }
+    </script>
+  </body>
+</html>
