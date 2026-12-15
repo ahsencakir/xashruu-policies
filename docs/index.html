@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>xashruu — Apps, Games & Privacy Policies</title>
+  <style>
+    :root {
+      --bg: #0b1320;
+      --surface: #131f33;
+      --border: #243652;
+      --text: #f8fafc;
+      --muted: #9fb0c7;
+      --accent: #14b8a6;
+      --accent-ink: #042f2e;
+      --accent-soft: rgba(20, 184, 166, 0.14);
+      --game-accent: #f59e0b;
+      --game-soft: rgba(245, 158, 11, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #113a3d 0%, var(--bg) 48%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 32px 16px 56px;
+      line-height: 1.58;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .section-title {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      margin: 26px 0 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .tag.game {
+      color: var(--game-accent);
+      background: var(--game-soft);
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn.soon {
+      background: rgba(159, 176, 199, 0.08);
+      color: var(--muted);
+      border: 1px dashed var(--border);
+      cursor: default;
+      pointer-events: none;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>xashruu</h1>
+        <p data-en="Mobile Apps, Games & Privacy Policies" data-tr="Mobil Uygulamalar, Oyunlar ve Gizlilik Politikaları">Mobile Apps, Games & Privacy Policies</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+      </div>
+    </header>
+
+    <h2 class="section-title" data-en="Apps" data-tr="Uygulamalar">Apps</h2>
+    <div class="grid">
+      <!-- 1. RafTakip -->
+      <article class="card">
+        <div>
+          <span class="tag" data-en="Productivity • Android" data-tr="Verimlilik • Android">Productivity • Android</span>
+          <h3>RafTakip</h3>
+          <p data-en="Retail barcode and on-device OCR expiration date tracker with FEFO front/back shelf alerts, rapid batch scanning, CSV reports, and daily reminders." data-tr="Mağaza ve marketler için barkod ve cihaz içi OCR son kullanma tarihi (SKT) okuyucu, FEFO öne/arkaya raf uyarısı, seri toplu tarama, CSV rapor ve günlük hatırlatıcı."></p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="./raftakip/" data-en="Privacy Policy" data-tr="Gizlilik Politikası">Privacy Policy</a>
+          <!-- Test veya Google Play linki hazır olunca class="btn secondary" yapıp href kısmına linki yapıştır -->
+          <a class="btn soon" href="#" aria-disabled="true" data-en="Google Play (Closed Test)" data-tr="Google Play (Kapalı Test)">Google Play (Closed Test)</a>
+        </div>
+      </article>
+
+      <!-- 2. VakitNote -->
+      <article class="card">
+        <div>
+          <span class="tag" data-en="Lifestyle & Notes • Android" data-tr="Yaşam & Notlar • Android">Lifestyle & Notes • Android</span>
+          <h3>VakitNote</h3>
+          <p data-en="Lightweight notes, checklists, and daily reminder companion designed for fast, distraction-free organization." data-tr="Günlük notlar, yapılacaklar listeleri ve hatırlatıcılar için sade, hızlı ve dikkat dağıtmayan kişisel düzenleme uygulaması."></p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="./vakitnote/" data-en="Privacy Policy" data-tr="Gizlilik Politikası">Privacy Policy</a>
+          <!-- Test veya Google Play linki hazır olunca class="btn secondary" yapıp href kısmına linki yapıştır -->
+          <a class="btn soon" href="#" aria-disabled="true" data-en="Google Play (Closed Test)" data-tr="Google Play (Kapalı Test)">Google Play (Closed Test)</a>
+        </div>
+      </article>
+
+      <!-- 3. Ashen Translator -->
+      <article class="card">
+        <div>
+          <span class="tag" data-en="Tools • Android" data-tr="Araçlar • Android">Tools • Android</span>
+          <h3>Ashen Translator</h3>
+          <p data-en="Fast and practical translation tool built for quick text translation and everyday multilingual communication." data-tr="Hızlı metin çevirisi ve günlük çok dilli iletişim için geliştirilmiş pratik ve sade çeviri uygulaması."></p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="./ashen-translator/" data-en="Privacy Policy" data-tr="Gizlilik Politikası">Privacy Policy</a>
+          <!-- Test veya Google Play linki hazır olunca class="btn secondary" yapıp href kısmına linki yapıştır -->
+          <a class="btn soon" href="#" aria-disabled="true" data-en="Google Play (Closed Test)" data-tr="Google Play (Kapalı Test)">Google Play (Closed Test)</a>
+        </div>
+      </article>
+    </div>
+
+    <h2 class="section-title" data-en="Games" data-tr="Oyunlar">Games</h2>
+    <div class="grid">
+      <!-- 4. CheckRift -->
+      <article class="card">
+        <div>
+          <span class="tag game" data-en="Game • Android" data-tr="Oyun • Android">Game • Android</span>
+          <h3>CheckRift</h3>
+          <p data-en="Fast-paced strategy & tactical challenge game built for quick sessions and replayable rounds on Android." data-tr="Android cihazlarda hızlı oturumlar ve tekrar oynanabilir turlar için tasarlanmış tempolu strateji oyunu."></p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="./checkrift/" data-en="Privacy Policy" data-tr="Gizlilik Politikası">Privacy Policy</a>
+          <!-- Test veya Google Play linki hazır olunca class="btn secondary" yapıp href kısmına linki yapıştır -->
+          <a class="btn soon" href="#" aria-disabled="true" data-en="Google Play (Closed Test)" data-tr="Google Play (Kapalı Test)">Google Play (Closed Test)</a>
+        </div>
+      </article>
+    </div>
+
+    <footer>
+      <span>© 2026 xashruu</span>
+      <span><a href="mailto:xashruu.interactive@outlook.com">xashruu.interactive@outlook.com</a></span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.title = isTr
+        ? 'xashruu — Uygulamalar, Oyunlar ve Gizlilik Politikaları'
+        : 'xashruu — Apps, Games & Privacy Policies';
+      document.querySelectorAll('[data-en]').forEach((el) => {
+        el.textContent = isTr ? el.getAttribute('data-tr') : el.getAttribute('data-en');
+      });
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+    }
+
+    (function initLang() {
+      const browserLang = (navigator.language || '').toLowerCase();
+      setLang(browserLang.startsWith('tr') ? 'tr' : 'en');
+    })();
+  </script>
+</body>
+</html>
