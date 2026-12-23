@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cryptblade — Privacy Policy / Gizlilik Politikası | xashruu</title>
+    <style>
+      :root {
+        --bg: #f8f6fc;
+        --bg-glow: #ede6fa;
+        --card: #ffffff;
+        --border: rgba(180, 83, 9, 0.22);
+        --line: rgba(15, 23, 42, 0.1);
+        --text: #1c162b;
+        --muted: #5a516e;
+        --gold: #b45309;
+        --gold-ink: #ffffff;
+        --pill: rgba(180, 83, 9, 0.10);
+        --switch-bg: #f1edf8;
+        --code-bg: #efeaf7;
+        --shadow: 0 12px 32px rgba(28, 22, 43, 0.08);
+      }
+      html[data-theme="dark"] {
+        --bg: #0f0a1e;
+        --bg-glow: #1f143d;
+        --card: #1a1233;
+        --border: rgba(245, 184, 46, 0.28);
+        --line: rgba(255, 255, 255, 0.1);
+        --text: #f3efe6;
+        --muted: #b8b0cc;
+        --gold: #f5b82e;
+        --gold-ink: #1a1233;
+        --pill: rgba(245, 184, 46, 0.16);
+        --switch-bg: rgba(0, 0, 0, 0.28);
+        --code-bg: rgba(0, 0, 0, 0.3);
+        --shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        background: radial-gradient(circle at top, var(--bg-glow) 0%, var(--bg) 60%);
+        color: var(--text);
+        min-height: 100vh;
+        line-height: 1.65;
+        padding: 24px 16px 48px;
+        transition: background 0.2s ease, color 0.2s ease;
+      }
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 22px 24px 28px;
+        box-shadow: var(--shadow);
+      }
+      .topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        padding-bottom: 14px;
+        margin-bottom: 18px;
+        border-bottom: 1px solid var(--line);
+      }
+      .back-link {
+        color: var(--gold);
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.92rem;
+      }
+      .back-link:hover { text-decoration: underline; }
+      .controls {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .theme-btn {
+        border: 1px solid var(--border);
+        background: var(--switch-bg);
+        color: var(--text);
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 6px 12px;
+        border-radius: 999px;
+        cursor: pointer;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 16px;
+        margin-bottom: 22px;
+      }
+      .brand {
+        font-size: 1.45rem;
+        font-weight: 800;
+        color: var(--gold);
+        margin: 0;
+      }
+      .sub {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 4px 0 0;
+      }
+      .lang-switch {
+        display: inline-flex;
+        gap: 2px;
+        background: var(--switch-bg);
+        padding: 3px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+      }
+      .lang-btn {
+        background: transparent;
+        border: none;
+        color: var(--muted);
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 5px 13px;
+        border-radius: 999px;
+        cursor: pointer;
+      }
+      .lang-btn.active {
+        background: var(--gold);
+        color: var(--gold-ink);
+      }
+      h2 {
+        color: var(--gold);
+        font-size: 1.08rem;
+        margin: 22px 0 8px;
+      }
+      p,
+      li {
+        color: var(--text);
+        font-size: 0.96rem;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      a {
+        color: var(--gold);
+      }
+      code {
+        background: var(--code-bg);
+        padding: 2px 6px;
+        border-radius: 5px;
+        font-size: 0.88em;
+      }
+      .badge {
+        display: inline-block;
+        background: var(--pill);
+        border: 1px solid var(--border);
+        color: var(--gold);
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+      .hidden {
+        display: none;
+      }
+      footer {
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+    </style>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('xashruu_theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <main>
+      <div class="topbar">
+        <a class="back-link" href="../" id="back-link">← All Apps</a>
+        <div class="controls">
+          <button type="button" id="btn-theme" class="theme-btn" onclick="toggleTheme()"></button>
+          <nav class="lang-switch" aria-label="Language switcher">
+            <button type="button" id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+            <button type="button" id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+          </nav>
+        </div>
+      </div>
+
+      <header>
+        <span class="badge">Cryptblade · com.xashruu.cryptblade</span>
+        <h1 class="brand" id="page-title">Privacy Policy</h1>
+        <p class="sub" id="page-sub">Publisher: xashruu · Last Updated: December 23, 2026</p>
+      </header>
+
+      <section id="sec-en" lang="en">
+        <p>
+          This Privacy Policy explains how <strong>xashruu</strong> handles information when you use the mobile game
+          <strong>Cryptblade</strong> (package ID: <code>com.xashruu.cryptblade</code>).
+        </p>
+
+        <h2>1. Zero Personal Data Collection</h2>
+        <p>
+          <strong>Cryptblade is a completely offline, single-player game and does not collect, store on external servers, sell, or share any personal data.</strong>
+          There are no user accounts, no login screens, no advertisements, and no third-party advertising SDKs,
+          advertising IDs (<code>AD_ID</code>), behavioral trackers, crash reporters, or analytics SDKs.
+        </p>
+
+        <h2>2. Local On-Device Storage</h2>
+        <p>
+          Game progress (class levels, subclasses, equipment, runes, pets, unlocked dungeon checkpoints, achievements,
+          and currencies) and preferences (language, sound effects, screen orientation, joystick placement, and
+          auto-attack setting) are stored strictly on your own device via local application storage
+          (<code>SharedPreferences</code>). Uninstalling the app permanently deletes this local data.
+        </p>
+
+        <h2>3. Permissions &amp; Network Access</h2>
+        <ul>
+          <li>
+            <strong>No sensitive permissions:</strong> Cryptblade does not request access to your camera, microphone,
+            location, contacts, photos, files, or phone state.
+          </li>
+          <li>
+            <strong>No background network traffic:</strong> The game operates 100% offline with no backend servers.
+            Network access occurs only if you explicitly tap the Privacy Policy button to open this page in your
+            device's external web browser.
+          </li>
+        </ul>
+
+        <h2>4. Children's Privacy</h2>
+        <p>
+          Because Cryptblade does not collect personal data, require accounts, display ads, or track users, it does
+          not knowingly collect personal information from children under 13 (or the applicable age in your
+          jurisdiction).
+        </p>
+
+        <h2>5. Changes &amp; Contact</h2>
+        <p>
+          If this policy is updated in future versions, the revised policy will be published on this page prior to
+          release.
+        </p>
+        <p>
+          For any questions or privacy requests, contact <strong>xashruu</strong> at
+          <a href="mailto:xashruu.interactive@outlook.com">xashruu.interactive@outlook.com</a>.
+        </p>
+      </section>
+
+      <section id="sec-tr" lang="tr" class="hidden">
+        <p>
+          Bu Gizlilik Politikası, <strong>xashruu</strong> tarafından sunulan <strong>Cryptblade</strong> mobil oyunu
+          (paket adı: <code>com.xashruu.cryptblade</code>) kullanılırken verilerin nasıl ele alındığını açıklar.
+        </p>
+
+        <h2>1. Kişisel Veri Toplanmaz</h2>
+        <p>
+          <strong>Cryptblade tamamen çevrimdışı çalışan tek oyunculu bir oyundur; hiçbir kişisel veriyi harici sunucularda toplamaz, satmaz ve üçüncü taraflarla paylaşmaz.</strong>
+          Oyunda hesap/giriş sistemi, reklam, reklam SDK'sı, Reklam Kimliği (<code>AD_ID</code>), davranış takip
+          aracı, çökme raporlayıcı veya analitik SDK bulunmaz.
+        </p>
+
+        <h2>2. Yalnızca Cihaz İçi Yerel Depolama</h2>
+        <p>
+          Oyun ilerlemesi (sınıf seviyeleri, alt sınıflar, ekipmanlar, rünler, yoldaşlar, açılan zindan checkpoint
+          katları, başarımlar ve oyun içi para birimleri) ile kullanıcı ayarları (dil, ses efektleri, ekran yönü,
+          joystick konumu ve oto düz vuruş tercihi) yalnızca kendi cihazınızda yerel uygulama depolama alanında
+          (<code>SharedPreferences</code>) saklanır. Uygulama cihazdan kaldırıldığında bu yerel veriler kalıcı olarak
+          silinir.
+        </p>
+
+        <h2>3. İzinler ve Ağ Erişimi</h2>
+        <ul>
+          <li>
+            <strong>Hassas cihaz izni kullanılmaz:</strong> Cryptblade kamera, mikrofon, konum, rehber, fotoğraf,
+            dosya veya telefon durumu izni istemez.
+          </li>
+          <li>
+            <strong>Arka plan ağ trafiği yok:</strong> Oyun herhangi bir sunucuya bağlanmadan %100 çevrimdışı çalışır.
+            Ağ erişimi yalnızca siz açıkça Gizlilik Politikası butonuna dokunarak bu sayfayı cihazınızın harici
+            tarayıcısında açtığınızda gerçekleşir.
+          </li>
+        </ul>
+
+        <h2>4. Çocukların Gizliliği</h2>
+        <p>
+          Cryptblade kişisel veri toplamadığı, hesap istemediği, reklam göstermediği ve kullanıcı takibi yapmadığı
+          için çocuklardan bilerek kişisel bilgi toplamaz.
+        </p>
+
+        <h2>5. Güncellemeler ve İletişim</h2>
+        <p>
+          Gelecek sürümlerde bu politika güncellenirse, yeni sürüm yayın öncesinde aynı adresten paylaşılacaktır.
+        </p>
+        <p>
+          Her türlü soru ve gizlilik talebiniz için <strong>xashruu</strong> yayıncısına
+          <a href="mailto:xashruu.interactive@outlook.com">xashruu.interactive@outlook.com</a>
+          adresinden ulaşabilirsiniz.
+        </p>
+      </section>
+
+      <footer>
+        © 2026 xashruu · Cryptblade · <a href="mailto:xashruu.interactive@outlook.com">xashruu.interactive@outlook.com</a>
+      </footer>
+    </main>
+
+    <script>
+      const THEME_KEY = 'xashruu_theme';
+      const LANG_KEY = 'xashruu_lang';
+
+      function getTheme() {
+        try {
+          const saved = localStorage.getItem(THEME_KEY);
+          if (saved === 'dark' || saved === 'light') return saved;
+        } catch (e) {}
+        return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          ? 'dark'
+          : 'light';
+      }
+
+      function getLang() {
+        try {
+          const saved = localStorage.getItem(LANG_KEY);
+          if (saved === 'en' || saved === 'tr') return saved;
+        } catch (e) {}
+        return (navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+      }
+
+      function applyTheme(theme, persist) {
+        document.documentElement.setAttribute('data-theme', theme);
+        if (persist) {
+          try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+        }
+        updateThemeButton(getLang(), theme);
+      }
+
+      function toggleTheme() {
+        const current = document.documentElement.getAttribute('data-theme') || getTheme();
+        applyTheme(current === 'dark' ? 'light' : 'dark', true);
+      }
+
+      function updateThemeButton(lang, theme) {
+        const isTr = lang === 'tr';
+        const btn = document.getElementById('btn-theme');
+        if (!btn) return;
+        btn.textContent = theme === 'dark'
+          ? (isTr ? '☀️ Açık' : '☀️ Light')
+          : (isTr ? '🌙 Koyu' : '🌙 Dark');
+      }
+
+      function setLang(lang, persist) {
+        const isTr = lang === 'tr';
+        if (persist !== false) {
+          try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+        }
+        document.documentElement.lang = isTr ? 'tr' : 'en';
+        document.title = isTr
+          ? 'Cryptblade — Gizlilik Politikası | xashruu'
+          : 'Cryptblade — Privacy Policy | xashruu';
+        document.getElementById('back-link').textContent = isTr ? '← Tüm Uygulamalar' : '← All Apps';
+        document.getElementById('page-title').textContent = isTr ? 'Gizlilik Politikası' : 'Privacy Policy';
+        document.getElementById('page-sub').textContent = isTr
+          ? 'Yayıncı: xashruu · Son Güncelleme: 23 Aralık 2026'
+          : 'Publisher: xashruu · Last Updated: December 23, 2026';
+
+        document.getElementById('sec-en').classList.toggle('hidden', isTr);
+        document.getElementById('sec-tr').classList.toggle('hidden', !isTr);
+        document.getElementById('btn-en').classList.toggle('active', !isTr);
+        document.getElementById('btn-tr').classList.toggle('active', isTr);
+        updateThemeButton(lang, document.documentElement.getAttribute('data-theme') || getTheme());
+      }
+
+      function syncFromStorage() {
+        applyTheme(getTheme(), false);
+        setLang(getLang(), false);
+      }
+
+      syncFromStorage();
+      window.addEventListener('pageshow', syncFromStorage);
+      window.addEventListener('storage', syncFromStorage);
+    </script>
+  </body>
+</html>
