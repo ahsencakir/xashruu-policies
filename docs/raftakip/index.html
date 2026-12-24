@@ -168,7 +168,7 @@
     <p class="meta" id="page-meta">
       Publisher: <strong>xashruu</strong> &nbsp;|&nbsp;
       Package: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp;
-      Last Updated: December 15, 2026
+      Last Updated: December 24, 2026
     </p>
 
     <section id="content-en">
@@ -193,7 +193,8 @@
       <p>Camera frames and selected gallery photos are never uploaded to any external server. Any temporary image files created during enhanced OCR processing are deleted automatically from the app cache immediately after recognition.</p>
 
       <h2>3. Optional Online Barcode Lookup</h2>
-      <p>If you scan a standard retail barcode that is not already in your local store catalog, RafTakip may query public open product databases (<strong>Open Food Facts</strong>, <strong>Open Products Facts</strong>, <strong>Open Beauty Facts</strong>, and <strong>UPCitemdb</strong>) over encrypted HTTPS using only the retail barcode number. Non-retail QR payloads (such as URLs or Wi-Fi credentials) and expiry dates are never transmitted externally.</p>
+      <p>All stock, shelf, and expiry records are stored strictly locally on your device. When the optional <strong>&ldquo;Auto-lookup products online&rdquo;</strong> setting is enabled and you scan a standard retail barcode not already in your local catalog, only the retail barcode number is sent anonymously over encrypted HTTPS to public <strong>Open Food Facts (ODbL)</strong> (and fallback open databases: <strong>Open Products Facts</strong>, <strong>Open Beauty Facts</strong>, and <strong>UPCitemdb</strong>). Personal data, location, stock quantities, expiry dates, camera frames, and non-retail QR payloads (such as URLs or Wi-Fi credentials) are never transmitted.</p>
+      <p>You can turn this option off at any time under <strong>Settings</strong> to use RafTakip 100% offline with zero network requests.</p>
 
       <h2>4. Notifications &amp; Exports</h2>
       <p><code>POST_NOTIFICATIONS</code> and <code>RECEIVE_BOOT_COMPLETED</code> are used strictly to schedule local on-device reminders for approaching expiry dates. CSV reports and JSON backups are generated locally and shared only when you explicitly tap Export.</p>
@@ -228,8 +229,9 @@
       </ul>
       <p>Kamera görüntüleri veya galeriden seçtiğiniz fotoğraflar hiçbir sunucuya yüklenmez; geliştirilmiş OCR işlemi sırasında oluşan geçici önbellek dosyaları okuma biter bitmez cihazdan silinir.</p>
 
-      <h2>3. İsteğe Bağlı Barkod Sorgusu (İnternet Kullanımı)</h2>
-      <p>Yerel mağaza kataloğunuzda kayıtlı olmayan standart bir perakende barkodunu okuttuğunuzda RafTakip, ürün adı ve markasını otomatik doldurmak için şifreli HTTPS üzerinden açık ürün veritabanlarına (<strong>Open Food Facts</strong>, <strong>Open Products Facts</strong>, <strong>Open Beauty Facts</strong>, <strong>UPCitemdb</strong>) yalnızca standart barkod numarasını sorar. URL veya Wi-Fi kodu içeren QR içerikleri ve SKT bilgileriniz dışarı gönderilmez.</p>
+      <h2>3. İsteğe Bağlı Çevrimiçi Barkod Sorgusu (Open Food Facts)</h2>
+      <p>Tüm stok, reyon ve son kullanma tarihi (SKT) verileri yalnızca cihazınızda yerel olarak tutulur. İsteğe bağlı <strong>&ldquo;İnternetten otomatik ürün bilgisi ara&rdquo;</strong> ayarı açıkken, yerel katalogda bulunmayan standart perakende barkodu okutulduğunda yalnızca barkod numarası anonim olarak şifreli HTTPS üzerinden herkese açık <strong>Open Food Facts (ODbL)</strong> servisine (ve yedek açık veritabanlarına: <strong>Open Products Facts</strong>, <strong>Open Beauty Facts</strong>, <strong>UPCitemdb</strong>) gönderilir. Kişisel veri, konum, stok bilgisi, SKT, kamera karesi veya perakende dışı QR içerikleri (URL, Wi-Fi kodu vb.) kesinlikle gönderilmez.</p>
+      <p>Bu ayar <strong>Ayarlar</strong> ekranından istenildiğinde kapatılarak sıfır internet isteğiyle tamamen çevrimdışı kullanılabilir.</p>
 
       <h2>4. Yerel Bildirimler ve Dışa Aktarma</h2>
       <p><code>POST_NOTIFICATIONS</code> ve <code>RECEIVE_BOOT_COMPLETED</code> izinleri yalnızca cihaz içi yaklaşan SKT hatırlatmaları için kullanılır. CSV ve JSON yedek dosyaları cihazınızda üretilir ve yalnızca siz paylaşmayı seçtiğinizde dışa aktarılır.</p>
@@ -301,8 +303,8 @@
         ? 'RafTakip — Gizlilik Politikası'
         : 'RafTakip — Privacy Policy';
       document.getElementById('page-meta').innerHTML = isTr
-        ? 'Yayıncı: <strong>xashruu</strong> &nbsp;|&nbsp; Paket Adı: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp; Son Güncelleme: 15 Aralık 2026'
-        : 'Publisher: <strong>xashruu</strong> &nbsp;|&nbsp; Package: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp; Last Updated: December 15, 2026';
+        ? 'Yayıncı: <strong>xashruu</strong> &nbsp;|&nbsp; Paket Adı: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp; Son Güncelleme: 24 Aralık 2026'
+        : 'Publisher: <strong>xashruu</strong> &nbsp;|&nbsp; Package: <code>com.xashruu.raftakip</code> &nbsp;|&nbsp; Last Updated: December 24, 2026';
       document.getElementById('back-link').textContent = isTr ? '← Tüm Uygulamalar' : '← All Apps';
 
       document.getElementById('content-en').classList.toggle('hidden', isTr);
