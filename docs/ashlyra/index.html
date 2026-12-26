@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashlyra — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #faf7f5;
+      --card: #ffffff;
+      --border: #e7ddd6;
+      --text: #1c1614;
+      --muted: #5f534c;
+      --accent: #d95d24;
+      --accent-ink: #ffffff;
+      --accent-soft: rgba(217, 93, 36, 0.11);
+      --code-bg: #f3ece7;
+    }
+    html[data-theme="dark"] {
+      --bg: #0c0d12;
+      --card: #16171e;
+      --border: #282a34;
+      --text: #f6f6f8;
+      --muted: #a6aab8;
+      --accent: #ff7a3d;
+      --accent-ink: #14110e;
+      --accent-soft: rgba(255, 122, 61, 0.14);
+      --code-bg: #1e2028;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 24px 22px;
+      margin-bottom: 20px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .controls { display: inline-flex; align-items: center; gap: 8px; }
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: var(--accent-ink); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+    }
+    h2 { font-size: 1.15rem; margin: 24px 0 10px; color: var(--text); }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--muted); font-size: 0.97rem; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+    code {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer {
+      margin-top: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('xashruu_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="topbar">
+        <a class="back-link" href="../" id="back-link">← All Apps</a>
+        <div class="controls">
+          <button type="button" id="btn-theme" class="theme-btn" onclick="toggleTheme()"></button>
+          <div class="lang-toggle" role="tablist" aria-label="Language">
+            <button type="button" id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+            <button type="button" id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h1>Ashlyra</h1>
+        <div class="meta" id="page-meta">
+          Package: <code>com.xashruu.ashlyra</code> &middot; Publisher: <strong>xashruu</strong> &middot; Effective: December 2026
+        </div>
+      </div>
+    </header>
+
+    <main id="section-en" class="card">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        <strong>Ashlyra</strong>, published by <strong>xashruu</strong>, is a personal, offline-first music player for Windows and Android. We respect your privacy and built Ashlyra so that xashruu does not collect, store, sell, or share your personal data.
+      </p>
+
+      <div class="highlight">
+        <strong>No Ads, No Analytics, No Account Required:</strong> Ashlyra contains no advertising SDKs, no third-party analytics or crash-tracking SDKs, requires no account or password sign-in, and never reads browser cookies or external account credentials.
+      </div>
+
+      <h2>1. Local-Only Library &amp; Listening Data</h2>
+      <p>Your music library and preferences stay strictly on your own device:</p>
+      <ul>
+        <li>Favorites, local playlists, listening history, listening summary statistics, downloaded offline audio/covers, cached lyrics/translations, and theme settings are stored locally in your device's SQLite database and app storage folder.</li>
+        <li>You can export or import your own JSON backup locally at any time, or delete all local data by uninstalling Ashlyra.</li>
+      </ul>
+
+      <h2>2. Online Playback, Search, Lyrics &amp; Import</h2>
+      <ul>
+        <li>When you search, play online tracks, fetch lyrics/translations, or import a public YouTube Music / Spotify playlist link, requests are made directly from your device without any user account or xashruu intermediary server.</li>
+        <li>Google Takeout / Exportify CSV/ZIP and text/HTML imports are parsed entirely on-device.</li>
+      </ul>
+
+      <h2>3. Optional Local Wi-Fi Features (QR Sync &amp; Ashlyra Connect)</h2>
+      <ul>
+        <li>When you explicitly enable <strong>QR Transfer</strong> or <strong>Ashlyra Connect</strong>, a temporary local-network-only HTTP/WebSocket server runs on your Wi-Fi (LAN) protected by a freshly generated token. No data leaves your local network or touches any cloud server.</li>
+        <li>On Android, the <code>CAMERA</code> permission is requested only if you open the QR scanner and is never used in the background.</li>
+      </ul>
+
+      <h2>4. Optional Discord Rich Presence (Windows)</h2>
+      <p>
+        On Windows, Ashlyra can optionally send the currently playing track title, artist, cover art URL, and elapsed timestamp to your locally running Discord desktop app over Windows named pipe IPC. This can be toggled off anytime in Settings.
+      </p>
+
+      <h2>5. Changes &amp; Contact</h2>
+      <p>
+        This Privacy Policy may be updated from time to time and posted on this page. For questions, contact: <a href="mailto:xashruu.interactive@outlook.com"><strong>xashruu.interactive@outlook.com</strong></a>.
+      </p>
+    </main>
+
+    <main id="section-tr" class="card hidden">
+      <h2>Gizlilik Politikası (Türkçe)</h2>
+      <p>
+        <strong>xashruu</strong> tarafından yayımlanan <strong>Ashlyra</strong>, Windows ve Android için kişisel, çevrimdışı öncelikli bir müzik uygulamasıdır. Gizliliğinize saygı duyuyoruz; xashruu hiçbir kişisel verinizi toplamaz, saklamaz, satmaz veya üçüncü taraflarla paylaşmaz.
+      </p>
+
+      <div class="highlight">
+        <strong>Reklamsız, Analitiksiz, Hesap Gerektirmez:</strong> Ashlyra reklam veya analitik/izleme SDK'sı içermez; hesap girişi, şifre veya tarayıcı çerezi istemez ve okumaz.
+      </div>
+
+      <h2>1. Yalnızca Cihazda Yerel Depolama</h2>
+      <p>Kütüphaneniz ve tercihleriniz yalnızca kendi cihazınızda saklanır:</p>
+      <ul>
+        <li>Favorileriniz, yerel çalma listeleriniz, dinleme geçmişiniz, dinleme özeti istatistikleriniz, indirilen çevrimdışı ses/kapak dosyalarınız, önbelleklenen şarkı sözü çevirileriniz ve tema ayarlarınız yalnızca cihazınızdaki yerel SQLite veritabanında ve uygulama klasöründe tutulur.</li>
+        <li>İstediğiniz zaman yerel JSON yedeği alabilir veya uygulamayı kaldırarak tüm yerel verileri silebilirsiniz.</li>
+      </ul>
+
+      <h2>2. Çevrimiçi Oynatma, Arama, Sözler ve İçe Aktarma</h2>
+      <ul>
+        <li>Arama yaptığınızda, çevrimiçi şarkı çaldığınızda, şarkı sözü/çeviri çektiğinizde veya herkese açık bir YouTube Music / Spotify liste bağlantısı aktardığınızda istekler doğrudan cihazınızdan hesap girişi olmadan yapılır; araya xashruu sunucusu girmez.</li>
+        <li>Google Takeout / Exportify CSV/ZIP ve metin/HTML içe aktarmaları tamamen cihaz içinde işlenir.</li>
+      </ul>
+
+      <h2>3. İsteğe Bağlı Yerel Wi-Fi Özellikleri (QR Aktarım &amp; Ashlyra Connect)</h2>
+      <ul>
+        <li><strong>QR Aktarım</strong> veya <strong>Ashlyra Connect</strong> özelliğini özellikle açtığınızda, yalnızca aynı yerel Wi-Fi (LAN) ağından erişilebilen ve tek kullanımlık/256-bit anahtarla korunan geçici yerel sunucu çalışır; verileriniz bulut sunucusuna gitmez.</li>
+        <li>Android'de <code>CAMERA</code> izni yalnızca QR tarayıcıyı açtığınızda istenir ve arka planda kesinlikle kullanılmaz.</li>
+      </ul>
+
+      <h2>4. İsteğe Bağlı Discord Rich Presence (Windows)</h2>
+      <p>
+        Windows'ta Ashlyra, isteğe bağlı olarak o an çalan şarkı adı, sanatçı, kapak bağlantısı ve ilerleme süresini yalnızca yerel bilgisayarda açık Discord masaüstü uygulamasına IPC üzerinden iletebilir. Bu özellik Ayarlar'dan tek tıkla kapatılabilir.
+      </p>
+
+      <h2>5. Değişiklikler ve İletişim</h2>
+      <p>
+        Bu Gizlilik Politikası zaman zaman güncellenebilir ve güncel sürüm bu sayfada yayımlanır. Sorularınız için: <a href="mailto:xashruu.interactive@outlook.com"><strong>xashruu.interactive@outlook.com</strong></a>.
+      </p>
+    </main>
+
+    <footer>
+      <span id="footer-copy">© 2026 xashruu &middot; Ashlyra</span>
+    </footer>
+  </div>
+
+  <script>
+    const THEME_KEY = 'xashruu_theme';
+    const LANG_KEY = 'xashruu_lang';
+
+    function getTheme() {
+      try {
+        const saved = localStorage.getItem(THEME_KEY);
+        if (saved === 'dark' || saved === 'light') return saved;
+      } catch (e) {}
+      return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ? 'dark'
+        : 'light';
+    }
+
+    function getLang() {
+      try {
+        const saved = localStorage.getItem(LANG_KEY);
+        if (saved === 'en' || saved === 'tr') return saved;
+      } catch (e) {}
+      return (navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+    }
+
+    function applyTheme(theme, persist) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (persist) {
+        try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+      }
+      updateThemeButton(getLang(), theme);
+    }
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme') || getTheme();
+      applyTheme(current === 'dark' ? 'light' : 'dark', true);
+    }
+
+    function updateThemeButton(lang, theme) {
+      const isTr = lang === 'tr';
+      const btn = document.getElementById('btn-theme');
+      if (!btn) return;
+      btn.textContent = theme === 'dark'
+        ? (isTr ? '☀️ Açık' : '☀️ Light')
+        : (isTr ? '🌙 Koyu' : '🌙 Dark');
+    }
+
+    function setLang(lang, persist) {
+      const isTr = lang === 'tr';
+      if (persist !== false) {
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      }
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.title = isTr
+        ? 'Ashlyra — Gizlilik Politikası'
+        : 'Ashlyra — Privacy Policy';
+      document.getElementById('section-en').classList.toggle('hidden', isTr);
+      document.getElementById('section-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('back-link').textContent = isTr ? '← Tüm Uygulamalar' : '← All Apps';
+      document.getElementById('page-meta').innerHTML = isTr
+        ? 'Paket: <code>com.xashruu.ashlyra</code> &middot; Yayıncı: <strong>xashruu</strong> &middot; Yürürlük: Aralık 2026'
+        : 'Package: <code>com.xashruu.ashlyra</code> &middot; Publisher: <strong>xashruu</strong> &middot; Effective: December 2026';
+      updateThemeButton(lang, document.documentElement.getAttribute('data-theme') || getTheme());
+    }
+
+    function syncFromStorage() {
+      applyTheme(getTheme(), false);
+      setLang(getLang(), false);
+    }
+
+    syncFromStorage();
+    window.addEventListener('pageshow', syncFromStorage);
+    window.addEventListener('storage', syncFromStorage);
+  </script>
+</body>
+</html>
