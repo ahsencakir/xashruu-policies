@@ -195,12 +195,19 @@
         <li>On Android, the <code>CAMERA</code> permission is requested only if you open the QR scanner and is never used in the background.</li>
       </ul>
 
-      <h2>4. Optional Discord Rich Presence (Windows)</h2>
+      <h2>4. Optional Song Recognition (Listen &amp; Find)</h2>
+      <ul>
+        <li>When you explicitly tap <strong>Listen &amp; Find</strong>, Ashlyra records a short (~6.5 second) audio clip using your microphone (Android / Windows) or Windows system audio loopback (<code>eRender</code>) strictly on demand—never in the background.</li>
+        <li>The temporary WAV clip is sent directly from your device to <strong>AudD</strong> (<code>https://api.audd.io/</code>) using either the default free test mode (~10 identifications/day) or an optional user-supplied AudD API key stored locally on your device, and the local clip file is deleted immediately after the request completes.</li>
+        <li><strong>Find by Lyrics</strong> uses <strong>LRCLIB</strong> (<code>lrclib.net</code>) and YouTube Music search without recording any audio.</li>
+      </ul>
+
+      <h2>5. Optional Discord Rich Presence (Windows)</h2>
       <p>
         On Windows, Ashlyra can optionally send the currently playing track title, artist, cover art URL, and elapsed timestamp to your locally running Discord desktop app over Windows named pipe IPC. This can be toggled off anytime in Settings.
       </p>
 
-      <h2>5. Changes &amp; Contact</h2>
+      <h2>6. Changes &amp; Contact</h2>
       <p>
         This Privacy Policy may be updated from time to time and posted on this page. For questions, contact: <a href="mailto:xashruu.interactive@outlook.com"><strong>xashruu.interactive@outlook.com</strong></a>.
       </p>
@@ -235,12 +242,19 @@
         <li>Android'de <code>CAMERA</code> izni yalnızca QR tarayıcıyı açtığınızda istenir ve arka planda kesinlikle kullanılmaz.</li>
       </ul>
 
-      <h2>4. İsteğe Bağlı Discord Rich Presence (Windows)</h2>
+      <h2>4. İsteğe Bağlı Şarkı Tanıma (Dinlet &amp; Bul)</h2>
+      <ul>
+        <li>Yalnızca <strong>Dinlet &amp; Bul</strong> butonuna açıkça dokunduğunuzda Ashlyra, arka planda çalışmadan yaklaşık ~6,5 saniyelik kısa bir ses klibi kaydeder (Android/Windows mikrofon veya Windows sistem sesi loopback).</li>
+        <li>Geçici WAV klibi doğrudan cihazınızdan <strong>AudD</strong> (<code>https://api.audd.io/</code>) servisine gönderilir (varsayılan ücretsiz test modu: günde ~10 deneme veya cihazınızda yerel olarak saklanan kendi AudD API anahtarınız) ve işlem biter bitmez yerel ses dosyası hemen silinir.</li>
+        <li><strong>Sözden Bul</strong> modu ise hiçbir ses kaydı almadan <strong>LRCLIB</strong> (<code>lrclib.net</code>) ve YouTube Music araması ile ücretsiz ve sınırsız çalışır.</li>
+      </ul>
+
+      <h2>5. İsteğe Bağlı Discord Rich Presence (Windows)</h2>
       <p>
         Windows'ta Ashlyra, isteğe bağlı olarak o an çalan şarkı adı, sanatçı, kapak bağlantısı ve ilerleme süresini yalnızca yerel bilgisayarda açık Discord masaüstü uygulamasına IPC üzerinden iletebilir. Bu özellik Ayarlar'dan tek tıkla kapatılabilir.
       </p>
 
-      <h2>5. Değişiklikler ve İletişim</h2>
+      <h2>6. Değişiklikler ve İletişim</h2>
       <p>
         Bu Gizlilik Politikası zaman zaman güncellenebilir ve güncel sürüm bu sayfada yayımlanır. Sorularınız için: <a href="mailto:xashruu.interactive@outlook.com"><strong>xashruu.interactive@outlook.com</strong></a>.
       </p>
