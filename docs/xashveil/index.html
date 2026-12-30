@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xashveil — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #f4f8fa;
+      --card: #ffffff;
+      --border: #d5e3ea;
+      --text: #0f1f2a;
+      --muted: #4b6170;
+      --accent: #0284c7;
+      --accent-ink: #ffffff;
+      --accent-soft: rgba(2, 132, 199, 0.10);
+      --code-bg: #e9f2f7;
+    }
+    html[data-theme="dark"] {
+      --bg: #0b1018;
+      --card: #131b27;
+      --border: #233146;
+      --text: #f3f7fb;
+      --muted: #9eb0c4;
+      --accent: #38bdf8;
+      --accent-ink: #071926;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --code-bg: #1a2434;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 24px 22px;
+      margin-bottom: 20px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .controls { display: inline-flex; align-items: center; gap: 8px; }
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: var(--accent-ink); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+    }
+    h2 { font-size: 1.15rem; margin: 24px 0 10px; color: var(--text); }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--muted); font-size: 0.97rem; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+    code {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer {
+      margin-top: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('xashruu_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="topbar">
+        <a class="back-link" href="../" id="back-link">← All Apps</a>
+        <div class="controls">
+          <button type="button" id="btn-theme" class="theme-btn" onclick="toggleTheme()"></button>
+          <div class="lang-toggle" role="tablist" aria-label="Language">
+            <button type="button" id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+            <button type="button" id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h1>Xashveil</h1>
+        <div class="meta" id="page-meta">
+          Platform: <code>Windows 11 (x64)</code> &middot; Publisher: <strong>Xashruu</strong> &middot; Effective: December 2026
+        </div>
+      </div>
+    </header>
+
+    <main id="section-en" class="card">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        <strong>Xashveil</strong>, published by <strong>Xashruu</strong>, is a lightweight, offline-first desktop shell for Windows 11 featuring a 60 FPS glass and transparency engine, customizable Dock, Top Bar, Start Menu, Quick Settings, Calendar, Bento Hub, and Dynamic Top Capsule. We respect your privacy and designed Xashveil so that it does not collect, store, sell, or share your personal data.
+      </p>
+
+      <div class="highlight">
+        <strong>No Ads, No Analytics, No Telemetry, No Account Required:</strong> Xashveil contains no advertising SDKs, no analytics or crash-tracking services, no telemetry, and requires no account or sign-in.
+      </div>
+
+      <h2>1. Local-Only Configuration (<code>config.toml</code>)</h2>
+      <p>All settings and preferences stay strictly on your own computer:</p>
+      <ul>
+        <li>Your themes, glass and opacity preferences, Dock and Top Bar layout, Start Menu options, widget positions, and custom colors are stored exclusively in a local <code>config.toml</code> file.</li>
+        <li>The installer edition stores data under <code>%APPDATA%\Xashveil</code>; the portable edition keeps all settings locally beside <code>xashveil.exe</code>.</li>
+      </ul>
+
+      <h2>2. On-Device Processing (Windows, Media, Wallpaper &amp; Sensors)</h2>
+      <p>Everything needed to render your desktop runs purely locally on your device:</p>
+      <ul>
+        <li>Active window titles and state, playing media cover artwork, desktop wallpaper color sampling, and Direct2D glass effects are processed solely in memory on your PC.</li>
+        <li>Optional hardware temperature and sensor readings (such as GPU telemetry via AMD ADLX) are displayed only on your screen and are never recorded or transmitted.</li>
+      </ul>
+
+      <h2>3. Optional Weather Lookup</h2>
+      <p>
+        By default, Xashveil makes no weather network requests. If you explicitly enter an optional location for the weather widget, Xashveil queries the weather service only with that location to display current conditions and forecasts.
+      </p>
+
+      <h2>4. Optional Update Check</h2>
+      <p>
+        Xashveil can optionally check GitHub Releases (<code>api.github.com</code>) to let you know when a newer version is available. No personal data, window activity, or hardware information is transmitted.
+      </p>
+
+      <h2>5. Data Deletion</h2>
+      <p>
+        You can remove all local preferences at any time by deleting <code>config.toml</code>, removing the portable folder, or uninstalling Xashveil.
+      </p>
+
+      <h2>6. Changes &amp; Contact</h2>
+      <p>
+        This Privacy Policy may be updated from time to time and posted on this page with an updated effective date. For questions, contact: <a href="mailto:xashruu.interactive@outlook.com"><strong>xashruu.interactive@outlook.com</strong></a>.
+      </p>
+    </main>
+
+    <main id="section-tr" class="card hidden">
+      <h2>Gizlilik Politikası (Türkçe)</h2>
+      <p>
+        <strong>Xashruu</strong> tarafından yayımlanan <strong>Xashveil</strong>, Windows 11 için 60 FPS cam/saydamlık motoru, özelleştirilebilir Dock, Üst Bar, Başlat Menüsü, Hızlı Ayarlar, Takvim, Bento Hub ve Dinamik Üst Kapsül sunan hafif ve çevrimdışı öncelikli bir masaüstü kabuğudur. Gizliliğinize saygı duyuyoruz; Xashveil kişisel verilerinizi toplamaz, saklamaz, satmaz veya üçüncü taraflarla paylaşmaz.
+      </p>
+
+      <div class="highlight">
+        <strong>Reklamsız, Analitiksiz, Telemetrisiz, Hesap Gerektirmez:</strong> Xashveil reklam SDK'sı, analitik, hata izleme veya telemetri içermez ve herhangi bir hesap ya da giriş istemez.
+      </div>
+
+      <h2>1. Yalnızca Yerel Yapılandırma (<code>config.toml</code>)</h2>
+      <p>Tüm ayar ve tercihleriniz yalnızca kendi bilgisayarınızda saklanır:</p>
+      <ul>
+        <li>Tema tercihleriniz, cam ve saydamlık ayarlarınız, Dock ve Üst Bar düzeniniz, Başlat Menüsü seçenekleriniz, widget konumlarınız ve özel renkleriniz yalnızca yerel <code>config.toml</code> dosyasında tutulur.</li>
+        <li>Kurulum sürümü ayarları <code>%APPDATA%\Xashveil</code> klasöründe, taşınabilir (portable) sürüm ise doğrudan <code>xashveil.exe</code> dosyasının yanında saklar.</li>
+      </ul>
+
+      <h2>2. Cihaz İçi İşleme (Pencere, Medya, Duvar Kâğıdı ve Sensörler)</h2>
+      <p>Masaüstü kabuğunun çalışması için gereken tüm işlemler yalnızca cihaz içinde yürütülür:</p>
+      <ul>
+        <li>Açık pencere bilgileri, çalan medya kapak görseli ve masaüstü duvar kâğıdından renk örneklemesi ile Direct2D cam efektleri yalnızca bilgisayarınızın belleğinde işlenir.</li>
+        <li>İsteğe bağlı donanım sıcaklığı ve sensör okumaları (ör. AMD ADLX üzerinden GPU verileri) yalnızca ekranınızda gösterilir; kaydedilmez veya dışarı gönderilmez.</li>
+      </ul>
+
+      <h2>3. İsteğe Bağlı Hava Durumu Sorgusu</h2>
+      <p>
+        Varsayılan olarak Xashveil hava durumu için hiçbir ağ isteği yapmaz. Hava durumu widget'ı için isteğe bağlı bir konum girdiğinizde yalnızca güncel hava durumunu göstermek amacıyla o konum bilgisiyle hava durumu sorgusu yapılır.
+      </p>
+
+      <h2>4. İsteğe Bağlı Güncelleme Kontrolü</h2>
+      <p>
+        Yeni sürüm olup olmadığını bildirmek için isteğe bağlı olarak GitHub Releases (<code>api.github.com</code>) kontrol edilebilir. Bu işlem sırasında hiçbir kişisel veri, pencere etkinliği veya donanım bilgisi gönderilmez.
+      </p>
+
+      <h2>5. Verilerin Silinmesi</h2>
+      <p>
+        <code>config.toml</code> dosyasını silerek, taşınabilir klasörü kaldırarak veya Xashveil'i sistemden kaldırarak tüm yerel ayarları istediğiniz zaman kalıcı olarak temizleyebilirsiniz.
+      </p>
+
+      <h2>6. Değişiklikler ve İletişim</h2>
+      <p>
+        Bu Gizlilik Politikası zaman zaman güncellenebilir ve güncel sürüm bu sayfada yayımlanır. Sorularınız için iletişim: <a href="mailto:xashruu.interactive@outlook.com"><strong>xashruu.interactive@outlook.com</strong></a>.
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 Xashruu &middot; Xashveil
+    </footer>
+  </div>
+
+  <script>
+    const THEME_KEY = 'xashruu_theme';
+    const LANG_KEY = 'xashruu_lang';
+
+    function getTheme() {
+      try {
+        const saved = localStorage.getItem(THEME_KEY);
+        if (saved === 'dark' || saved === 'light') return saved;
+      } catch (e) {}
+      return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ? 'dark'
+        : 'light';
+    }
+
+    function getLang() {
+      try {
+        const saved = localStorage.getItem(LANG_KEY);
+        if (saved === 'en' || saved === 'tr') return saved;
+      } catch (e) {}
+      return (navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+    }
+
+    function applyTheme(theme, persist) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (persist) {
+        try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+      }
+      updateThemeButton(getLang(), theme);
+    }
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme') || getTheme();
+      applyTheme(current === 'dark' ? 'light' : 'dark', true);
+    }
+
+    function updateThemeButton(lang, theme) {
+      const isTr = lang === 'tr';
+      const btn = document.getElementById('btn-theme');
+      if (!btn) return;
+      btn.textContent = theme === 'dark'
+        ? (isTr ? '☀️ Açık' : '☀️ Light')
+        : (isTr ? '🌙 Koyu' : '🌙 Dark');
+    }
+
+    function setLang(lang, persist) {
+      const isTr = lang === 'tr';
+      if (persist !== false) {
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      }
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.title = isTr
+        ? 'Xashveil — Gizlilik Politikası'
+        : 'Xashveil — Privacy Policy';
+      document.getElementById('back-link').textContent = isTr ? '← Tüm Uygulamalar' : '← All Apps';
+      document.getElementById('page-meta').innerHTML = isTr
+        ? 'Platform: <code>Windows 11 (x64)</code> &middot; Yayıncı: <strong>Xashruu</strong> &middot; Yürürlük: Aralık 2026'
+        : 'Platform: <code>Windows 11 (x64)</code> &middot; Publisher: <strong>Xashruu</strong> &middot; Effective: December 2026';
+
+      document.getElementById('section-en').classList.toggle('hidden', isTr);
+      document.getElementById('section-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      updateThemeButton(lang, document.documentElement.getAttribute('data-theme') || getTheme());
+    }
+
+    function syncFromStorage() {
+      applyTheme(getTheme(), false);
+      setLang(getLang(), false);
+    }
+
+    syncFromStorage();
+    window.addEventListener('pageshow', syncFromStorage);
+    window.addEventListener('storage', syncFromStorage);
+  </script>
+</body>
+</html>
